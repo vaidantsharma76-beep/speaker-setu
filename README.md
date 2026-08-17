@@ -1,17 +1,26 @@
-# speak_setu
+# SpeakSetu 🐼
 
-A new Flutter project.
+A voice-first AI chatbot app built with Flutter, powered by Google's Gemini API.
+
+## Features
+- 🎙️ Voice-based conversations — speak your question, hear the answer
+- ⌨️ Text input support alongside voice
+- 🌏 Multi-language support for Indian languages
+- 💬 Multi-session chat history — start new chats, revisit past conversations
+- 🔍 Real-time web search grounding for live queries (weather, news, etc.)
+- 🎨 Custom dark theme with animated mascot
+
+## Tech Stack
+- **Framework:** Flutter
+- **AI:** Google Gemini API (gemini-3.6-flash)
+- **Voice:** flutter_tts, speech_to_text
+- **Animation:** Lottie
 
 ## Getting Started
+1. Clone the repo
+2. Run `flutter pub get`
+3. Add your own Gemini API key in `lib/main.dart`
+4. Run `flutter run`
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Status
+Actively in development — recent additions include text input, live search grounding, and a redesigned UI.
